@@ -1,0 +1,10 @@
+name: Nithya First Workflow
+on: workflow_dispatch
+jobs:
+  nithya-first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Nithya print greeting
+        run: echo "Hello World!"
+      - name: Nithya print goodbye
+        run: echo "Done - bye"
